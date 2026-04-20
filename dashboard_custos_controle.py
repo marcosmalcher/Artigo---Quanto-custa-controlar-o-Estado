@@ -131,8 +131,7 @@ TCE_data = {
 
 # ── CGE — valores reais empenhados (R$ milhões) ──────────────────
 # ⚠️ BA/RS: CGE integrada à SEFAZ (não segregada); AP/RN: portal indisponível;
-#    RO: valor anômalo (~orç. estadual completo); SE: dados não condensados;
-#    PI 2024/25: integrada à SEFAZ → todos zerados com nota metodológica
+#    SE: dados não condensados; PI 2024/25: integrada à SEFAZ → zerados com nota metodológica
 CGE_data = {
     "AC": {2023:   1.49, 2024:   1.61, 2025:   2.57},
     "AL": {2023:   3.81, 2024:   4.30, 2025:   4.12},
@@ -155,7 +154,7 @@ CGE_data = {
     "RJ": {2023: 110.39, 2024: 107.97, 2025: 120.06},
     "RN": {2023:   0.00, 2024:   0.00, 2025:   0.00},
     "RS": {2023:   0.00, 2024:   0.00, 2025:   0.00},
-    "RO": {2023:   0.00, 2024:   0.00, 2025:   0.00},
+    "RO": {2023:  12.94, 2024:  16.04, 2025:  17.42},
     "RR": {2023:   9.74, 2024:   9.13, 2025:  10.54},
     "SC": {2023:  38.65, 2024:  41.16, 2025:  45.35},
     "SP": {2023:  57.33, 2024:  83.72, 2025: 102.37},
@@ -212,7 +211,7 @@ PIB_data = {
 
 # Estados com CGE integrada à SEFAZ ou dado indisponível/anômalo
 CGE_NA_SEFAZ    = {"BA", "RS"}
-CGE_INDISPONIVEL = {"AP", "RN", "RO", "SE"}
+CGE_INDISPONIVEL = {"AP", "RN", "SE"}
 
 
 @st.cache_data
@@ -641,7 +640,6 @@ padding:12px 18px;margin:4px 0 10px 0;'>
 <span style='color:#ffe082;font-size:0.82rem;line-height:1.8;'>
 &bull; <b>BA · RS</b> — CAGE/AGE integrada à SEFAZ: o orçamento da controladoria não é segregado nas LOAs estaduais.<br>
 &bull; <b>AP · RN</b> — Portal de transparência fora do ar: dados de CGE indisponíveis para todos os anos.<br>
-&bull; <b>RO</b> — Valor anômalo (~R$ 13,6 bi = orçamento estadual completo?): descartado por inconsistência.<br>
 &bull; <b>SE</b> — Dados não consolidados no portal de transparência.<br>
 <span style='color:#bdbdbd;'>Para esses estados, o <b>Custo de Agência ≡ TCE</b> (controle externo apenas).
 A subestimação do custo real é reconhecida como limitação do estudo.</span>
@@ -1155,7 +1153,7 @@ with st.expander("📖 Nota Metodológica"):
     |--------|----------|---------|
     | **BA · RS** | CAGE/AGE integrada à SEFAZ — orçamento não segregado nas LOAs | CGE zerada; Custo de Agência = TCE apenas |
     | **AP · RN** | Portal de transparência fora do ar em todos os anos coletados | CGE zerada; Custo de Agência = TCE apenas |
-    | **RO** | Valor anômalo (~R$ 13,6 bi): provavelmente orçamento estadual completo | CGE zerada; valor descartado |
+    | **RO** | Valor corrigido: R$ 12,94 mi (2023) / R$ 16,04 mi (2024) / R$ 17,42 mi (2025) | CGE incluída normalmente |
     | **SE** | Dados não consolidados no portal estadual | CGE zerada |
     | **PI** | CGE disponível apenas em 2023 (R$ 1,79 mi); 2024/25 integrados à SEFAZ | CGE zerada em 2024/25 |
 
