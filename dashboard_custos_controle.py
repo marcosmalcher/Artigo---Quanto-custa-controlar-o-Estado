@@ -599,7 +599,7 @@ with st.sidebar:
         "<b>Custo de Agência = TCE + CGE</b><br>"
         "Art. 70 CF/88<br>"
         "CGE na SEFAZ: <b>BA · RS</b><br>"
-        "CGE indisponível: <b>AP · RN · RO · SE</b><br>"
+        "CGE indisponível: <b>AP · RN · SE</b><br>"
         "Fonte: LOAs · IBGE · SICONFI</span></div>",
         unsafe_allow_html=True,
     )
@@ -1153,7 +1153,6 @@ with st.expander("📖 Nota Metodológica"):
     |--------|----------|---------|
     | **BA · RS** | CAGE/AGE integrada à SEFAZ — orçamento não segregado nas LOAs | CGE zerada; Custo de Agência = TCE apenas |
     | **AP · RN** | Portal de transparência fora do ar em todos os anos coletados | CGE zerada; Custo de Agência = TCE apenas |
-    | **RO** | Valor corrigido: R$ 12,94 mi (2023) / R$ 16,04 mi (2024) / R$ 17,42 mi (2025) | CGE incluída normalmente |
     | **SE** | Dados não consolidados no portal estadual | CGE zerada |
     | **PI** | CGE disponível apenas em 2023 (R$ 1,79 mi); 2024/25 integrados à SEFAZ | CGE zerada em 2024/25 |
 
